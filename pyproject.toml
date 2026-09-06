@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-rescue-cli"
+version = "0.1.0"
+description = "Repair common malformed JSON conservatively and show every change before you trust the output."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "zchstime" }]
+keywords = ['json', 'parser', 'developer-tools', 'data-cleaning', 'automation', 'local-first']
+
+[project.scripts]
+json-rescue = "json_rescue_cli.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
